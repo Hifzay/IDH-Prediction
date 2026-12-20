@@ -1,0 +1,12 @@
+{
+  "frozen_thresholds_sha256": "00a8844b1c077098a751dfeea2bd1427783b24e8a9e989fb64f54b555801be24",
+  "calibrators_sha256": "c9bfed8387240dee836b979cb647d1793c32ae27b20ea4cbcfb865157bc168a1",
+  "conformal_sha256": "09cc114ec0e74b61b7baee88a15758e205ee8599b5fffc3a74e358f89180b7d0",
+  "alpha": 0.1,
+  "n_boot": 1000,
+  "bootstrap_seed": 42,
+  "target": "test",
+  "n_test_anchors": 26695,
+  "n_test_patients": 45,
+  "n_test_positives": 1124
+}
